@@ -1,0 +1,16 @@
+cyfitter.h
+#define I2C_scl__0__PORT 4u
+#define I2C_scl__0__SHIFT 0u
+#define I2C_sda__0__PORT 4u
+#define I2C_sda__0__SHIFT 1u
+#define Pin_Mark__0__PORT 0u
+#define Pin_Mark__0__SHIFT 2u
+#define SW_Tx_UART_tx__0__PORT 2u
+#define SW_Tx_UART_tx__0__SHIFT 7u
+#define CYDEV_BCLK__SYSCLK__HZ 24000000U
+
+cyfitter_cfg.c / SCB
+CY_SET_REG32((void *)(CYREG_CLK_DIVIDER_A00), 0x8000000Eu);
+#define I2C_I2C_OVS_FACTOR_LOW         (8u)
+#define I2C_I2C_OVS_FACTOR_HIGH        (8u)
+#define I2C_I2C_DATA_RATE_ACTUAL       (100u)

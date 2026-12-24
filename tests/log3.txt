@@ -1,0 +1,27 @@
+Scan 0x08..0x77
+  0x1C LIS3MDL
+  0x24 PCF8574 (LCD1602)
+  0x6A LSM6DS3TR-C
+  0x76 BMP280
+Found: 4
+LSM WHO_AM_I: 6A OK
+LIS WHO_AM_I: 3D OK
+BMP ID: 58 OK
+LSM  acc[mg] 0 0 999  gyr[mdps] 0 0 0  T[C] 25.00
+LIS  mag[mG] 1000 0 0  T[C] 26.00
+BMP polls=1 T[C] 25.08  raw P 0
+ODR 12.5 Hz: Z mean 1001.34 mg, span 63 LSB (3.84 mg)
+ODR 104 Hz: Z mean 1001.34 mg, span 63 LSB (3.84 mg)
+ODR 416 Hz: Z mean 1001.34 mg, span 63 LSB (3.84 mg)
+
+192 readings, BMP compensation=2508; NACK/BUS/TIMEOUT handled
+XLDA=0: TIMEOUT after 400 polls
+LSM WHO_AM_I: 69 WRONG
+LSM WHO_AM_I: 6A OK
+
+Negative Z / synthetic amplitudes 4, 12, 32
+ODR 12.5 Hz: Z mean -999.42 mg, span 8 LSB (0.48 mg)
+ODR 104 Hz: Z mean -999.42 mg, span 24 LSB (1.46 mg)
+ODR 416 Hz: Z mean -999.42 mg, span 64 LSB (3.90 mg)
+
+PASS 3
